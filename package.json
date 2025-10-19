@@ -1,0 +1,19 @@
+{
+  "name": "quizzes",
+  "version": "1.0.0",
+  "description": "/quiz-humanas\r |-- index.html\r |-- quiz.html\r |-- resultado.html\r |-- /css\r |   |-- style.css\r |-- /js\r |   |-- script.js\r |   |-- quiz.js\r |   |-- resultado.js\r # Projeto Quiz de Humanas",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "quiz.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.4"
+  }
+}

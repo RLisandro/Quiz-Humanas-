@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz em Andamento</title>
+    <!-- Busca o style.css na mesma pasta -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <!-- BOTÃO DE RETORNO -->
+      <a href="index.html" class="btn btn-home">Início</a>
+      <h1>Quiz de Humanas</h1>
+    </header>
+
+    <main>
+      <div class="container">
+        <h2 id="titulo-quiz">Carregando...</h2>
+
+        <!--  Placar de Pontuação -->
+        <div id="placar">Pontuação: 0</div>
+
+        <div id="mensagem-feedback" class="mensagem"></div>
+
+        <div id="quiz-container">
+          <p id="pergunta-texto"></p>
+          <div id="opcoes-container">
+            <!-- Opções serão inseridas aqui -->
+          </div>
+        </div>
+
+        <div class="botoes-acao">
+          <button id="proxima-pergunta" class="btn">Próxima Pergunta</button>
+          <a href="index.html" id="voltar-inicio" class="btn btn-secundario"
+            >Voltar ao Início</a
+          >
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; Projeto Educacional - 2025</p>
+    </footer>
+
+    <!-- Busca o quiz.js na mesma pasta -->
+    <script src="quiz.js"></script>
+  </body>
+</html>
